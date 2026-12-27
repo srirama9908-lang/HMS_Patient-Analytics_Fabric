@@ -1,0 +1,88 @@
+{
+  "sources": [
+    {
+      "id": "e4810b92-78cb-43ea-bcba-97e5559b0a15",
+      "name": "CustomEndpoint-Source",
+      "type": "CustomEndpoint",
+      "properties": {}
+    }
+  ],
+  "destinations": [
+    {
+      "id": "d55d888d-cc74-45a7-86ba-bbdc69278657",
+      "name": "Lakehouse",
+      "type": "Lakehouse",
+      "properties": {
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "471eb101-f7a2-ba71-416a-a2b033f9afa4",
+        "schema": "dbo",
+        "deltaTable": "PateintMonitoring",
+        "inputSerialization": {
+          "type": "Json",
+          "properties": {
+            "encoding": "UTF8"
+          }
+        }
+      },
+      "inputNodes": [
+        {
+          "name": "PatientRealtimeEvents-stream"
+        }
+      ],
+      "inputSchemas": [
+        {
+          "name": "PatientRealtimeEvents-stream",
+          "schema": {
+            "columns": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "ff465e07-31dc-4025-a757-d6771ebca462",
+      "name": "Eventhouse",
+      "type": "Eventhouse",
+      "properties": {
+        "dataIngestionMode": "ProcessedIngestion",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "itemId": "cd537c89-62b8-a303-4cdf-56a35d724323",
+        "databaseName": "HMS_EventHouse",
+        "tableName": "PatientMonitoring",
+        "inputSerialization": {
+          "type": "Json",
+          "properties": {
+            "encoding": "UTF8"
+          }
+        }
+      },
+      "inputNodes": [
+        {
+          "name": "PatientRealtimeEvents-stream"
+        }
+      ],
+      "inputSchemas": [
+        {
+          "name": "PatientRealtimeEvents-stream",
+          "schema": {
+            "columns": []
+          }
+        }
+      ]
+    }
+  ],
+  "streams": [
+    {
+      "id": "eaa5cd5c-fc8d-406b-b342-4c83762a1852",
+      "name": "PatientRealtimeEvents-stream",
+      "type": "DefaultStream",
+      "properties": {},
+      "inputNodes": [
+        {
+          "name": "CustomEndpoint-Source"
+        }
+      ]
+    }
+  ],
+  "operators": [],
+  "compatibilityLevel": "1.1"
+}

@@ -1,0 +1,11 @@
+expression 'DirectLake - PatientMonitoring' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/e006c83d-9553-41da-a146-4a7e07ac60ad/33f9afa4-a2b0-416a-ba71-f7a2471eb101", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: ee09f6ce-9b51-46e7-a80e-b0cdf8a72ef3
+
+	annotation PBI_IncludeFutureArtifacts = False
+
+	annotation PBI_RemovedChildren = [{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[gold_patient_latest]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[patientmonitoring_silver]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[department_summary]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[gold_hospital_kpis]"}},"objectType":"Table"},{"remoteItemId":{"analysisServicesObject":{"sourceName":null,"sourceLineageTag":"[dbo].[PateintMonitoring]"}},"objectType":"Table"}]
+

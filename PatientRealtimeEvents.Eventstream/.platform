@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventstream",
+    "displayName": "PatientRealtimeEvents"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "204a2946-b927-9561-4872-7b0d4369a1d2"
+  }
+}

@@ -1,0 +1,62 @@
+table gold_department_summary
+	lineageTag: cab0d445-4abe-4866-9fb3-ad80df7bf143
+	sourceLineageTag: [dbo].[gold_department_summary]
+
+	column department
+		dataType: string
+		lineageTag: 12762170-03af-4050-b63d-0f48750343e3
+		sourceLineageTag: department
+		summarizeBy: none
+		sourceColumn: department
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_events
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f273b66-fbf9-4cd2-9a9c-db4c7f93e441
+		sourceLineageTag: total_events
+		summarizeBy: sum
+		sourceColumn: total_events
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_heart_rate
+		dataType: double
+		lineageTag: 88c88f85-2baa-4f66-aa22-8843045495ed
+		sourceLineageTag: avg_heart_rate
+		summarizeBy: sum
+		sourceColumn: avg_heart_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column avg_oxygen_level
+		dataType: double
+		lineageTag: 2af66bf8-3ba8-44c5-8c77-b24b200ba32c
+		sourceLineageTag: avg_oxygen_level
+		summarizeBy: sum
+		sourceColumn: avg_oxygen_level
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column latest_event_time
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 72dbc3a0-af86-4493-9589-8b4e61bef0bd
+		sourceLineageTag: latest_event_time
+		summarizeBy: none
+		sourceColumn: latest_event_time
+
+		annotation SummarizationSetBy = Automatic
+
+	partition gold_department_summary = entity
+		mode: directLake
+		source
+			entityName: gold_department_summary
+			schemaName: dbo
+			expressionSource: 'DirectLake - PatientMonitoring'
+

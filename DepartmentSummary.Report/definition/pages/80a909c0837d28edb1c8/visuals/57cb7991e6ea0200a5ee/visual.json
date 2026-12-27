@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "57cb7991e6ea0200a5ee",
+  "position": {
+    "x": 10.525354042941983,
+    "y": 0,
+    "z": 0,
+    "height": 185.94792142530835,
+    "width": 1908.5975331201462,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Department Summary",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "66pt"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "KQLDatabase",
+    "displayName": "HMS_EventHouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cd537c89-62b8-a303-4cdf-56a35d724323"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "SilverLayer"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6d1ae4e7-120f-8c3d-4c3b-24b69226b2e8"
+  }
+}
